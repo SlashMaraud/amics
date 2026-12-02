@@ -49,11 +49,11 @@ acestream://1e55e58ae8e246fb7ea7129e23d4b1c190c2293b
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p *
 acestream://882fd5082c2848801d964b76174c8bfdc571e6f5
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
-acestream://076fcd76a8a57177547bc34f949a161f541168c6
+acestream://a0b794839c3d095ad594139b0b349169b7ea9e19
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
 acestream://ed7e13883118caa91c23dd8778f0afe826e9de3e
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
-acestream://a0b794839c3d095ad594139b0b349169b7ea9e19
+acestream://076fcd76a8a57177547bc34f949a161f541168c6
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="LA LIGA",M+ LaLiga 2 720p **
 acestream://1a0648404d994959e326db01b08d62620ce725a6
 #EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="LA LIGA",M+ LaLiga 4 720p **
@@ -105,9 +105,9 @@ acestream://6734c9557818d7556e73054828f6e34cb24f9706
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 720p **
 acestream://c2531732c5eba5d799dbce2a0e390436b3b40b69
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
-acestream://1fb9b05f30cfa674264a3426167b0b65810571ae
-#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
 acestream://b2574f1ce717712d46fb573bc4ab898dfaa3ea74
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p **
+acestream://1fb9b05f30cfa674264a3426167b0b65810571ae
 #EXTINF:-1 group-title="MOTOGP",luz *
 acestream://be162a5d2a965ab98186d2317f4d172e07e6b38c
 #EXTINF:-1 group-title="MOTOGP",luz **
@@ -115,11 +115,11 @@ acestream://8c0562a702e1424fc904ac8f900eda3b26e7f96b
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/hXinMW0gpJZ21tefgfVij_aZ3V1g3zS2-Dw5HN2zOXkFZiYrWSHhcEDp9xIKN93eVAgH550-Og=s900-c-k-c0x00ffffff-no-rj" group-title="MOTOGP",Sky Sport MotoGP 1080p **
 acestream://e80c2a7c0b05a33233badb7e28254e276bb6e27f
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p *
-acestream://76afa0fa7f8caaf423fafd8ff9805972e0d3755c
+acestream://8e695129aeb8a16d5a8b35363c38bb97218a802b
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p *
 acestream://3a4d97d4c76e21e161f4e99966d81db23e14471b
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p *
-acestream://8e695129aeb8a16d5a8b35363c38bb97218a802b
+acestream://76afa0fa7f8caaf423fafd8ff9805972e0d3755c
 
 # ==========================================
 # FIN DE CANALES AUTOMÁTICOS
