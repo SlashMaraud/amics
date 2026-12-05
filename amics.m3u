@@ -63,11 +63,11 @@ acestream://c38f839dc3abffba543e222f49b4f877ca3585b7
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 1080p *
 acestream://467a8996171ed43478334e7881c5d13f82b69c57
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 1080p **
+acestream://295605d40eee5ba2b9edbae2c69db08e531701e2
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 1080p **
 acestream://103960d205a386d093beb4b220ca94d0050aea1e
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 1080p **
 acestream://55ccb5be2bd7e5044c689d4defd05dc517a3b6da
-#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 1080p **
-acestream://295605d40eee5ba2b9edbae2c69db08e531701e2
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 720p *
 acestream://9a47390f1b83d71795f297b819ffe92bb6763663
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 720p **
@@ -105,11 +105,11 @@ acestream://e80fc6192b49b080d9cc87f3f448dcb408a4c6e6
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p **
 acestream://e2e77a9286f288041a9e981b6524b655723897ec
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
-acestream://faff1685aede16cf4347e3071f5b9d2d78e2b983
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
 acestream://cb2d111a304bb5a1b9770e9f331148155045717d
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
 acestream://64c8942cc3a7d51ca21ae219887336cd3c43f083
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
+acestream://faff1685aede16cf4347e3071f5b9d2d78e2b983
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="LA LIGA",M+ LaLiga 2 720p **
 acestream://8dceab4ee9766b51a0e8342ea90d9adf4243e0a8
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="LA LIGA",M+ LaLiga 2 1080p **
@@ -125,9 +125,9 @@ acestream://840056c618948600fc5ea470609e83e3576044c0
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p *
 acestream://1f0de44e02a173e86e17123f9cd162561f3227dd
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
-acestream://f95fc7fd20d9e5f819f051041fe47fe45377ca12
-#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
 acestream://d5de19e63a3a302fa47eb4b1b9ff99ec9e623a3b
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
+acestream://f95fc7fd20d9e5f819f051041fe47fe45377ca12
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 2 720p *
 acestream://98dbce760b7cc6eb2dbfb31a379e5debcaaf93f7
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 2 1080p *
@@ -237,11 +237,11 @@ acestream://6bbf5785b10048c736ddacba0d0e0ae875996f07
 #EXTINF:-1 group-title="UFC",UFC *
 acestream://cae44f9c4e6142b8f623c584cbd48c1b95e20cae
 #EXTINF:-1 group-title="UFC",UFC *
-acestream://b9f68ad179890da9c415e6e5edac9230883b12b8
+acestream://1f9b75c101c2edb3b670647c0b40734e3de64bc0
 #EXTINF:-1 group-title="UFC",UFC *
 acestream://7258394ce167f114c1a82956b38469321ad681a7
 #EXTINF:-1 group-title="UFC",UFC *
-acestream://1f9b75c101c2edb3b670647c0b40734e3de64bc0
+acestream://b9f68ad179890da9c415e6e5edac9230883b12b8
 #EXTINF:-1 group-title="UFC",UFC **
 acestream://7b626df8d18753d27658838149a6435a1a62009a
 
