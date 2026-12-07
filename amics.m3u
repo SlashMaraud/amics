@@ -40,8 +40,6 @@ acestream://93ec6cc79675602d7fd724340d7e10aac8deb33e
 acestream://030fad49ad68d8ba4ab08a46a84e36b85b679bd1
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/8K0VrQV/hypermotion2.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 1080p *
 acestream://55df1b623b34e431df8a1b3fa85599629e6f8c66
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/8K0VrQV/hypermotion2.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 1080p **
-acestream://01a827c577bb944fe4afe27cc83f8e8e187ece90
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p **
 acestream://39016e498bcd8cf6d5f23572e91e6c069b3393d8
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
@@ -57,9 +55,9 @@ acestream://ac21a32b6a6eaded381caa508d1a83c796b36cba
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p *
 acestream://e880ab7163b092526a6c85c578d04a5a66658b9e
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
-acestream://d5ead78367b0f9427ffbf2d6e32f340b65c46b13
-#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
 acestream://a04015db1c03bf7b0f58702fb253da3c3f375f65
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
+acestream://d5ead78367b0f9427ffbf2d6e32f340b65c46b13
 #EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="MOVISTAR DEPORTES",M+ Golf 720p *
 acestream://562b99e0b5d6877682a539423fb4e4bae48eeb47
 #EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="MOVISTAR DEPORTES",M+ Golf 1080p **
@@ -70,16 +68,14 @@ acestream://34b61541bb2fe8f27a76ad94329be434a4090d32
 acestream://d5315aa825153e19f6062e611b3e097bf745621d
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 720p *
 acestream://47d56510611cc08a1210ce1eabf9a309dc50fa0c
-#EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 1080p *
-acestream://8a085704847e6cde789f73ceb78ab46b081a9a3c
 #EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 720p *
 acestream://57506bf315f1b138713ea72c2e97e62dd3bdbe1d
 #EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 1080p **
 acestream://93093630e69cb55fd98345a18cdee97ccf98b304
 #EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="RFEF TV",RFEF TV 1080p *
-acestream://86153335e0add10d241c3c88983b8a54a14aa574
-#EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="RFEF TV",RFEF TV 1080p *
 acestream://465ce25ecfdde3c0dfc0bbe9ee2e67a0122af8ed
+#EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="RFEF TV",RFEF TV 1080p *
+acestream://86153335e0add10d241c3c88983b8a54a14aa574
 #EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="RFEF TV",RFEF TV 1080p **
 acestream://64b6821813c0a169dfae4a26080d8bc552088dc3
 #EXTINF:-1 group-title="DEPORTES",A Punt 1080p *
@@ -92,8 +88,6 @@ acestream://fb5b9b30510430d606be5510e346a11eb6b993e5
 acestream://299bd6a1886d10bdfa91a0a4a548bb0f39b5ecc6
 #EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 1080p **
 acestream://c1b0b9cc3ae824d1443da6f4202ea1523ed0ec77
-#EXTINF:-1 group-title="GOLF",Sky Sport Golf **
-acestream://452e3b683f486e5e74e1fd095785a10da032d1a3
 #EXTINF:-1 group-title="GOLF",Sky Sports Golf 720p *
 acestream://07c9d15e105b69c046054148960cd9634178a211
 #EXTINF:-1 group-title="GOLF",Sky Sports Golf 1080p *
