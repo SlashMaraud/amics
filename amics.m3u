@@ -13,9 +13,9 @@ acestream://d70c3045c16bcc00107efa071589fdeef09447a7
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p *
 acestream://f5c1472dea24100c071b50dfac30a0d1d10605c5
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
-acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
 acestream://9c20fb0be1246be3fc9db8d76a7b5b150737454e
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
+acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549
 #EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 720p *
 acestream://d20221c109bb12a97d8041f3a6d98e2e1b89a179
 #EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 1080p **
@@ -65,9 +65,9 @@ acestream://d617b21308586dd2e7519d100908373e016d10d6
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p *
 acestream://ba7ae8913bc07a8221273768a49b0dd79b577b10
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
-acestream://bc9b30e2b9f68f1bf8086bbb8a91769d79542f0c
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
 acestream://093ee9a0b6b526f37f1b746b181b705041c072ae
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
+acestream://bc9b30e2b9f68f1bf8086bbb8a91769d79542f0c
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
 acestream://050b5aa555e30f2e5c198b82f9569edd9cb11073
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="LA LIGA",M+ LaLiga 2 720p **
@@ -164,8 +164,18 @@ acestream://a2a0bddf8816babbbc1a700521df07f8a27750ea
 acestream://83f10a526eff9c9635550ea6a76216ba0314fcee
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 720p **
 acestream://458272263fa9a1eeda73057132947bb266ffff42
+#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p **
+acestream://de58a8a54619f51c74f210e3b848e29a4ca402fe
+#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p **
+acestream://f465ca1864d69432c321b56b34a4a2405456f64f
+#EXTINF:-1 group-title="OTROS",TYSON FURY VS ANTHONY JOSHUA **
+acestream://47cb55c0c7bc697e57f48c8cb8ea773fb00ed2ec
 #EXTINF:-1 group-title="OTROS",Tyson Fury vs Anthony Joshua **
 acestream://d768f7a6deea74ecfc934c26663db5234077b69a
+#EXTINF:-1 group-title="OTROS",Tyson Fury vs Anthony Joshua - 5:00 PM - Netflix Español **
+acestream://d5659d46afae95cc83f901b955a6ed5b2f03ef81
+#EXTINF:-1 group-title="OTROS",TYSON FURY VS ANTHONY JOSHUA NETFLIX **
+acestream://b6e9036388f0c5c3a877de9d998f9bafee820d83
 
 # ==========================================
 # FIN DE CANALES AUTOMÁTICOS
