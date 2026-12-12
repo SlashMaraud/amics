@@ -13,11 +13,9 @@ acestream://184baa1b17d648f72af397ac9752b26aa9f7d378
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p *
 acestream://83dde4c7d29af84142dcd0ab99d8b64d6712bfd4
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
-acestream://9c20fb0be1246be3fc9db8d76a7b5b150737454e
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
 acestream://9c081f3fa177232d4eb6e53ed3b5b41c58146549
-#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 720p *
-acestream://72fb7685ae1572574b1fdbe29aa22dac7aa79a25
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
+acestream://9c20fb0be1246be3fc9db8d76a7b5b150737454e
 #EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 1080p **
 acestream://8706a7531516285f1379173ba9eb8776712d9e19
 #EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 3 720p *
@@ -52,8 +50,6 @@ acestream://45ac4740366a2cfec8dc2246488c93008b60bcda
 acestream://17e9380a12173c2185f1ecf8ec419917c2b311d4
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 1080p **
 acestream://7b0a0b63c51a3a038db9a4623edd1d4ece86107a
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 1080p *
-acestream://f2b82a312729a2f645614ca1d9305b4caa3fe861
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 1080p **
 acestream://05927d2aac2575e5cc831aca6cbc6c9470336989
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/8K0VrQV/hypermotion2.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 1080p **
@@ -73,9 +69,9 @@ acestream://6164f5fed6b14e5a6509f259d72dee7570090021
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
 acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
-acestream://cd101f9de15832fe55317a092fc3d1644e4ff291
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
 acestream://a9c1c281f7968ad258de289ab2e26ef76f16991a
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
+acestream://cd101f9de15832fe55317a092fc3d1644e4ff291
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="LA LIGA",M+ LaLiga 2 720p **
 acestream://f063f909e29602ae8ba8207ecb0880dcc520c8a7
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="LA LIGA",M+ LaLiga 2 1080p **
@@ -124,8 +120,6 @@ acestream://8322b1a5299dad6fbb4630500457b930dc874a30
 acestream://7334617fd5256ee9d60f4178efbe8992eed215a2
 #EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-logo="https://i.ibb.co/q95fBKV/deportes2.png" group-title="MOVISTAR DEPORTES",M+ Deportes 2 720p *
 acestream://0072ce80c2a535ca68a0ce26c1115727e6b6a759
-#EXTINF:-1 tvg-id="M+ Deportes 4" tvg-logo="https://i.ibb.co/WDN9NN9/deportes4.png" group-title="MOVISTAR DEPORTES",M+ Deportes 4 720p *
-acestream://32196b54adce1f3d8927192fe9a4f9f19c63d867
 #EXTINF:-1 tvg-id="M+ Deportes 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/deportes-5-por-movistar-plus-es.png" group-title="MOVISTAR DEPORTES",M+ Deportes 5 1080p *
 acestream://810e8113924b9d569a19b8e2fb05ecb2456c3443
 #EXTINF:-1 tvg-id="M+ Deportes 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/deportes-5-por-movistar-plus-es.png" group-title="MOVISTAR DEPORTES",M+ Deportes 5 1080p **
@@ -144,8 +138,10 @@ acestream://9e0f6339b24abfade4e7f2cba67cc66540f47279
 acestream://6f41a6b0d844cbba61aa75df5da7d80568d222c5
 #EXTINF:-1 group-title="TDT",M+ 0 1080p **
 acestream://3bb4ab78251e3e6b973968aad941bd11cf4b3aa7
+#EXTINF:-1 group-title="AYUDANOS",AYUDANOS *
+acestream://c78209ca1bf3e43df5be1c689e9f03b07ec88c0c
 #EXTINF:-1 group-title="AYUDANOS",AYUDANOS **
-acestream://f6acb65ad50415c1544bd29a465f50ff4f916b2d
+acestream://2339898607f1520c322bb132f461c1b8a5e6a994
 #EXTINF:-1 tvg-id="Esport 3" tvg-logo="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951.jpg" group-title="DEPORTES",Esport3 1080p **
 acestream://761e7f978a36dff56a37a78003356e41c2202c75
 #EXTINF:-1 tvg-id="Real Madrid TV" tvg-logo="https://cdn.sincroguia.tv/uploads/channels/xlogo-real-madrid-tv-158.jpg.pagespeed.ic.MN53oqBu9E.jpg" group-title="DEPORTES",Real Madrid TV 1080p **
