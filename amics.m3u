@@ -19,15 +19,15 @@ acestream://4c39f7ca19dd7300ec8b2d8594897a672064c421
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 720p **
 acestream://5fc8ed2e8055f14f5f8d80eaf970f8018d8c2fac
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
-acestream://70d2f5c067bc6cd376a47783c66e915922c14b43
+acestream://6164f5fed6b14e5a6509f259d72dee7570090021
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
 acestream://0080e1c0dace8dac0567f0e0bbc62ff54d851f65
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p **
-acestream://6164f5fed6b14e5a6509f259d72dee7570090021
+acestream://70d2f5c067bc6cd376a47783c66e915922c14b43
 #EXTINF:-1 group-title="AYUDANOS",AYUDANOS *
-acestream://9d73349a70a197fb902b5f6bc83d565582270f9b
+acestream://e44fc871b950417a67ec9851e2c1ed2b1d1c547f
 #EXTINF:-1 group-title="AYUDANOS",AYUDANOS **
-acestream://6e447fbbc1fe737b4576c57b97d5f196c051067f
+acestream://68bec478893e87f44229ed5b7ec7d483fe20bca4
 #EXTINF:-1 tvg-id="Esport 3" tvg-logo="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951.jpg" group-title="DEPORTES",Esport3 720p *
 acestream://50403627a4a5dfc3e13447ac29612cbbdfbd5b50
 #EXTINF:-1 tvg-id="Esport 3" tvg-logo="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951.jpg" group-title="DEPORTES",Esport3 1080p *
@@ -40,10 +40,6 @@ acestream://7871eb2e71066203f9b6fa7301c1b82f5b839734
 acestream://c9003f80224a0595e6e5d9745c4843ae357aad68
 #EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 1080p **
 acestream://c963fb897fb22007f20452bdf741430ebd46a83d
-#EXTINF:-1 tvg-logo="https://espnpressroom.com/us/files/2023/02/New-NBA-Logo.png" group-title="NBA",NBA ESPN 720p *
-acestream://b7de665a1961424dd92c1079252b1840cdd6999c
-#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p *
-acestream://39f79353c15a6291f0d136a0ddcbe6c731bff7e1
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p *
 acestream://20b2969310ff2e6c430247f44ede3ee7fec6e94e
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 1080p **
