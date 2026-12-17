@@ -14,8 +14,6 @@ acestream://b4887efefe2ec4453d661ace41cc33e2cfc3a6a9
 acestream://0d1083284f941eb10201ad06c0ed59192a106909
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="MOTOGP",Dazn MotoGP 1080p *
 acestream://a7765a1772ffc1a265ea1ed1e57cc8d83283e3dd
-#EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p *
-acestream://4085f03ff041ed855b3f1097e4c33956e21f3841
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p **
 acestream://fa365e95ca3db3d324b3b4e2e106beb8a960b39a
 #EXTINF:-1 group-title="OTROS",OFF siempre *
