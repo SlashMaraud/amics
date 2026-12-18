@@ -36,6 +36,12 @@ acestream://8c241a6226711bed95ecc52ab0a8a358219cfbee
 acestream://527f92fd8a24ec6e3178eeb3f2b0d8b454c6fba9
 #EXTINF:-1 tvg-id="Movistar Plus+ HD" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 1080p **
 acestream://a1ec2689c6915b4ea4f78962c9398423275cc6e4
+#EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="MOVISTAR DEPORTES",M+ Golf 720p *
+acestream://d2646985d1caa2ca4e1e77ab9b7cefc4114a7660
+#EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="MOVISTAR DEPORTES",M+ Golf 1080p *
+acestream://9b47aa6d30cb6665a37a80ad390b33cac0bea6cb
+#EXTINF:-1 tvg-id="M+ Golf 2 HD" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/irjqp71744196637.png" group-title="MOVISTAR DEPORTES",M+ Golf 2 1080p *
+acestream://3ced1e043d49bd6ed33e70f15620e65ee75b1915
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 720p *
 acestream://efe6240756d0daaf1555b354d11f7c7307377069
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 1080p *
@@ -56,8 +62,8 @@ acestream://fb0579e07e6d8400912aac2513c3b64b0eb62649
 acestream://724bd560abd94bae7cb31044c962b373df6a7097
 #EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 1080p **
 acestream://491a83f7e52cecab268e3b9adbcf845846ba704a
-#EXTINF:-1 group-title="INFANTIL",Disney jr *
-acestream://86b5660f573d1d6496a1fca0ed3a391ca2f71530
+#EXTINF:-1 group-title="GOLF",Sky Sports Golf 720p *
+acestream://1196d74ed907fb09f2f5682de810b3fe18d9b4e4
 
 # ==========================================
 # FIN DE CANALES AUTOMÁTICOS
