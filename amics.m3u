@@ -77,9 +77,9 @@ acestream://724bd560abd94bae7cb31044c962b373df6a7097
 #EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 1080p **
 acestream://491a83f7e52cecab268e3b9adbcf845846ba704a
 #EXTINF:-1 group-title="GOLF",Sky Sport Golf **
-acestream://ef01ae3e768f6f652418e9e0ba546268b8a9106b
-#EXTINF:-1 group-title="GOLF",Sky Sport Golf **
 acestream://b7e25c841f1a7ca8620567523f1dfb04f4bb20d8
+#EXTINF:-1 group-title="GOLF",Sky Sport Golf **
+acestream://ef01ae3e768f6f652418e9e0ba546268b8a9106b
 #EXTINF:-1 group-title="GOLF",Sky Sports Golf 720p *
 acestream://1196d74ed907fb09f2f5682de810b3fe18d9b4e4
 
