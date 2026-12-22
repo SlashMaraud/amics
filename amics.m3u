@@ -118,8 +118,6 @@ acestream://86d5dd535f3bceb1ee1417d53f677e301321a275
 acestream://63445be23a833f339df283006e1a92ecb0c30190
 #EXTINF:-1 group-title="DEPORTES",Popular TV Murcia **
 acestream://d1200d1a1d1b6703bfa21c483b7ab7d96bbd7cc1
-#EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 720p *
-acestream://68910a2b808f9b56e61f13775eff07c4fb448aa8
 #EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 720p **
 acestream://8fd6284178a3dd5bd21a71a9f4df35b72642b2ce
 #EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 1080p *
