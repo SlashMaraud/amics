@@ -16,8 +16,6 @@ acestream://3484a8e34b537369be31cf353106616bc50fa51d
 acestream://32c0dc396f2fd6e9e5ce5b40dd7b8fba9033cccf
 #EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 1080p **
 acestream://8c3fd465543db33f5c4e2f722d82c7688c71cf0e
-#EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 1080p **
-acestream://e0de0bc2f76c4c1c88141d49efdbcab539fecb0c
 #EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 2 720p *
 acestream://5026c14e4d72aa4da9c940a2462b1b42bf7916e6
 #EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 2 1080p *
@@ -71,13 +69,13 @@ acestream://ec982051f574e33a59fc8faec76368154c2b9c96
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 720p *
 acestream://55d02b3940db68dd135a7b1a054b509ef3858d2c
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p *
-acestream://8eb35ebc7ba8a53d02ecb54b830de3fde2ccf94f
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p *
 acestream://1e1e7dbb0bef4d470f81f748cee7bfbd1a09c8ce
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga Bar 1080p **
 acestream://b5410ca4e61dfccf5422d317ce83efece0d0b292
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBCa6SydXxbOh3qbRLTAWW6FOnRo5nXa9kw&s" group-title="LA LIGA",SKY Sports LaLiga 720p *
 acestream://5da2bc44e27d9307ec11a4cdcb0d7b8681ac389e
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBCa6SydXxbOh3qbRLTAWW6FOnRo5nXa9kw&s" group-title="LA LIGA",SKY Sports LaLiga 720p **
+acestream://d3accca7e0103e7bcd32a74eb4442a032985ad30
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBCa6SydXxbOh3qbRLTAWW6FOnRo5nXa9kw&s" group-title="LA LIGA",SKY Sports LaLiga 1080p *
 acestream://08cb91af5076771a4bc1126bba5bcfef04c1c9b7
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 720p *
@@ -102,8 +100,6 @@ acestream://4ba0f2df9f0d26bc52be38e5f1540a9bddc6a926
 acestream://54f9015cc268e0b53697671827c34a505e2ea18e
 #EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 720p *
 acestream://9e944e87930cd5b7aa9f585f82658e83ec5e27b8
-#EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 1080p *
-acestream://1c940d5c4b36c87df2576fc504e68ba928ebbd38
 #EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 1080p **
 acestream://3f8f83bcf2a76be7f67a30b16307f0c7a6b15117
 #EXTINF:-1 tvg-id="M+ Vamos 3" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 3 720p *
@@ -137,7 +133,7 @@ acestream://8a82bd04204e55a3f2b3257b8ff2727fb0ca941f
 #EXTINF:-1 tvg-logo="https://www.vhv.rs/dpng/d/431-4310509_nba-league-pass-logo-png-transparent-nba-league.png" group-title="NBA",NBA League Pass 720p *
 acestream://295b5c17efb3847cb045dcd4ffc5fc6275ffb19e
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1951065414118539266/9Go2oZlV_400x400.jpg" group-title="TENNIS",Sky Sport Tennis 1080p **
-acestream://350764fda2ed9d96f065845e710369c84c2f9c47
+acestream://2ab661e702e5e89b28e4063dcb582f8a623dbae7
 
 # ==========================================
 # FIN DE CANALES AUTOMÁTICOS
