@@ -97,9 +97,9 @@ acestream://8fc2415550327ca958e030edc46e10f7157871d1
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
 acestream://1c84ba900e71ef6b1a29594bd545d762c2c4350a
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
-acestream://11583e19bfda730b2e3c74180f2248c966b305b8
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
 acestream://a15102fd5c1700ed6125749e950620d6ae7ab464
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA LIGA",M+ LaLiga 1080p **
+acestream://11583e19bfda730b2e3c74180f2248c966b305b8
 #EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="LA LIGA",M+ LaLiga 4 720p **
 acestream://9d4be936ff7b8afb564a56451fa0d26f0c9e8296
 #EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="LA LIGA",M+ LaLiga 4 1080p **
@@ -199,9 +199,9 @@ acestream://e2d58d52ba7e7f4449d9e2c9738dba57e52329ac
 #EXTINF:-1 group-title="OTROS",Alexander Zverev vs Carlos Alcaraz **
 acestream://4f8769935d66260342f5c9952f5e85134acf5472
 #EXTINF:-1 group-title="OTROS",Alexander Zverev vs Carlos Alcaraz **
-acestream://4444d16d9dcca039f505ecb36c7bf3c56dfb93ea
-#EXTINF:-1 group-title="OTROS",Alexander Zverev vs Carlos Alcaraz **
 acestream://5f43ce5f387e89cb2aeaf0095bbd30d663030af7
+#EXTINF:-1 group-title="OTROS",Alexander Zverev vs Carlos Alcaraz **
+acestream://4444d16d9dcca039f505ecb36c7bf3c56dfb93ea
 
 # ==========================================
 # FIN DE CANALES AUTOMÁTICOS
