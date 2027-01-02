@@ -72,12 +72,8 @@ acestream://1c84ba900e71ef6b1a29594bd545d762c2c4350a
 acestream://9d4be936ff7b8afb564a56451fa0d26f0c9e8296
 #EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="LA LIGA",M+ LaLiga 4 1080p **
 acestream://43bff902f5caee547b0efa9e409e0ec5baaf4952
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBCa6SydXxbOh3qbRLTAWW6FOnRo5nXa9kw&s" group-title="LA LIGA",SKY Sports LaLiga 720p *
-acestream://b25585d05e043b35ebeb4f915669c91005d2b25c
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBCa6SydXxbOh3qbRLTAWW6FOnRo5nXa9kw&s" group-title="LA LIGA",SKY Sports LaLiga 720p **
 acestream://7da833de6dab3751eb0772638685628a0c92e54d
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBCa6SydXxbOh3qbRLTAWW6FOnRo5nXa9kw&s" group-title="LA LIGA",SKY Sports LaLiga 1080p *
-acestream://7b0f97e8d2ec4dcbdd44a8f31f6953731c015eaa
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 720p *
 acestream://98d6e1ceca94e76521035953d6d7486e8d3b33c7
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 720p **
@@ -113,7 +109,7 @@ acestream://f6953f55d8bc785aead6505f1f8e9c408f292ea2
 #EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="RFEF TV",RFEF TV 1080p **
 acestream://57eb4b35991ecd21af01ceadfad3fc5e8888944a
 #EXTINF:-1 group-title="AYUDANOS",AYUDANOS *
-acestream://0ba27cd4e6720c68de68cab9381bb6d260f64b30
+acestream://deca4a2b20a630efdcff8cb80bc071a7f991a2fc
 #EXTINF:-1 tvg-logo="https://xldartscompany.co.uk/cdn/shop/files/rn-image_picker_lib_temp_111761f6-a22e-4b71-8a20-60a37a396cac.jpg" group-title="DARDOS",UK SKY SKY Darts 1080p *
 acestream://5fec1befab7c1ec81763154db341e41472dd111d
 #EXTINF:-1 tvg-id="Esport 3" tvg-logo="https://img.3cat.cat/multimedia/jpg/1/5/1697802708951.jpg" group-title="DEPORTES",Esport3 720p *
